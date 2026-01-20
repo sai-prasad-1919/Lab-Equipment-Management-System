@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Equipments"> 
+        <b> CPUs </b>
+        <hr>
+        <div id="boxA"> <img src="/monitor.png"> Lenevo CPUs </div>
+        <hr>
+        <div id="boxB"> <button id="currentBtn"> Current CPUs </button></div>
+        <hr>
+        <div id="boxC"> <button id="requiredBtn"> Required CPUs </button></div>
+        <hr>
+        <div id="result"></div> 
+
+        <script>
+
+            const requiredCPUs = 70;  
+            const currentCPUs = 60;  
+
+            const currentBtn = document.getElementById("currentBtn");
+            const requiredBtn = document.getElementById("requiredBtn");
+            const resultDiv = document.getElementById("result");
+
+            currentBtn.addEventListener("click", () => {
+                resultDiv.innerHTML = `<b>Current CPUs:</b> ${currentCPUs}`;
+            });
+
+            requiredBtn.addEventListener("click", () => {
+                let message = `<b>Required CPUs:</b> ${requiredCPUs}
+                <br>`;
+                if(currentCPUs >= requiredCPUs){
+                    message += `<span style="color:white;">✅ <b> Lab is ready for the exam. </b></span>`;
+                } else {
+                    message += `<span style="color:black;">❌ <b> Lab is NOT ready. Need ${requiredCPUs - currentCPUs} more CPUs. <b> </span>`;
+                }
+                resultDiv.innerHTML = message;
+            });
+        </script>
+
+        <link rel="stylesheet" href="CPUs.css">
+        
+    </div>
+
+</body>
+</html>

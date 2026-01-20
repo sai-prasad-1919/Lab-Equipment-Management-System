@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Equipments"> 
+        <b> Monitors </b>
+        <hr>
+        <div id="boxA"> <img src="/monitor.png"> Lenevo ThinkPad Monitors </div>
+        <hr>
+        <div id="boxB"> <button id="currentBtn"> Current Monitors </button></div>
+        <hr>
+        <div id="boxC"> <button id="requiredBtn"> Required Monitors </button></div>
+        <hr>
+        <div id="result"></div> 
+
+        <script>
+
+            const requiredMonitors = 70;  
+            const currentMonitors = 60;  
+
+            const currentBtn = document.getElementById("currentBtn");
+            const requiredBtn = document.getElementById("requiredBtn");
+            const resultDiv = document.getElementById("result");
+
+            currentBtn.addEventListener("click", () => {
+                resultDiv.innerHTML = `<b>Current Monitors:</b> ${currentMonitors}`;
+            });
+
+            requiredBtn.addEventListener("click", () => {
+                let message = `<b>Required Monitors:</b> ${requiredMonitors}
+                <br>`;
+                if(currentMonitors >= requiredMonitors){
+                    message += `<span style="color:white;">✅ <b> Lab is ready for the exam. </b></span>`;
+                } else {
+                    message += `<span style="color:black;">❌ <b> Lab is NOT ready. Need ${requiredMonitors - currentMonitors} more monitors. <b> </span>`;
+                }
+                resultDiv.innerHTML = message;
+            });
+        </script>
+
+        <link rel="stylesheet" href="monitor.css">
+        
+    </div>
+
+</body>
+</html>

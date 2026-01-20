@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Faculty Login</h2>
+    <p class="subtitle">Authorized Faculty Only</p>
+
+    <form id="loginForm">
+
+      <div class="input-group">
+        <input type="email" id="email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" required>
+        <label>Password</label>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="switch">
+        <a href="#" id="forgotPassword">Forgot Password?</a>
+      </p>
+
+      <p class="switch">
+        New faculty? <a href="signup.html">Create account</a>
+      </p>
+
+    </form>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script type="module" src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+  <script type="module" src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth.js"></script>
+
+  <!-- Your login logic -->
+  <script type="module" src="login.js"></script>
+
+</body>
+</html>

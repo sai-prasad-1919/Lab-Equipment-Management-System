@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty Signup</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Faculty Registration</h2>
+    <p class="subtitle">Lab Equipment Availability Checker</p>
+
+    <form id="signupForm" novalidate>
+
+      <div class="input-group">
+        <input type="text" id="facultyId" required>
+        <label>Faculty ID</label>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="name" required>
+        <label>Faculty Name</label>
+        <small class="error"></small>
+      </div>
+
+      <!-- Department Dropdown -->
+      <div class="input-group">
+        <select id="department" required>
+          <option value="">Department</option>
+          <option>Department of Biomedical Engineering</option>
+          <option>Department of Chemical Engineering</option>
+          <option>Department of Civil Engineering</option>
+          <option>Department of Computer Science and Engineering</option>
+          <option>Department of Electrical and Electronics Engineering</option>
+          <option>Department of Electronics and Communication Engineering</option>
+        </select>
+        <label>Department</label>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="email" id="email" required>
+        <label>Email</label>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" required>
+        <label>Password</label>
+        <small class="error"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="confirmPassword" required>
+        <label>Confirm Password</label>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Register</button>
+
+      <p class="switch">
+        Already registered? <a href="login.html">Login</a>
+      </p>
+
+    </form>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+</html>

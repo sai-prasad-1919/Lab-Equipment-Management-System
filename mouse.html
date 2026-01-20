@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Equipments"> 
+        <b> Mouses </b>
+        <hr>
+        <div id="boxA"> <img src="/monitor.png"> Lenevo Mouses </div>
+        <hr>
+        <div id="boxB"> <button id="currentBtn"> Current Mouses </button></div>
+        <hr>
+        <div id="boxC"> <button id="requiredBtn"> Required Mouses </button></div>
+        <hr>
+        <div id="result"></div> 
+
+        <script>
+
+            const requiredMouses = 70;  
+            const currentMouses = 60;  
+
+            const currentBtn = document.getElementById("currentBtn");
+            const requiredBtn = document.getElementById("requiredBtn");
+            const resultDiv = document.getElementById("result");
+
+            currentBtn.addEventListener("click", () => {
+                resultDiv.innerHTML = `<b>Current Mouses:</b> ${currentMouses}`;
+            });
+
+            requiredBtn.addEventListener("click", () => {
+                let message = `<b>Required Mouses:</b> ${requiredMouses}
+                <br>`;
+                if(currentMouses >= requiredMouses){
+                    message += `<span style="color:white;">✅ <b> Lab is ready for the exam. </b></span>`;
+                } else {
+                    message += `<span style="color:black;">❌ <b> Lab is NOT ready. Need ${requiredMouses - currentMouses} more mouses. <b> </span>`;
+                }
+                resultDiv.innerHTML = message;
+            });
+        </script>
+
+        <link rel="stylesheet" href="mouse.css">
+        
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> <b> Computer Lab </b></h1>
+    <div id = "EqCont"> <b> EQUIPMENTS </b>
+        <hr>
+        <div id = "boxA"> <button data-page = monitor.html> Monitors </button> </div>
+        <hr>
+        <div id = "boxB"> <button data-page = CPUs.html> CPUs </button> </div>
+        <hr>
+        <div id = "boxc"> <button data-page = mouse.html> Mouses </button> </div>
+        <hr>
+    </div>
+
+    <script>
+    document.querySelectorAll("#EqCont button").forEach(button => {
+        button.addEventListener("click", () => {
+            window.location.href = button.dataset.page;
+            // alert(button.innerText + "selected");
+        });
+    });
+    </script>
+
+    <link rel = "stylesheet" href = "computer.css">
+
+</body>
+</html>

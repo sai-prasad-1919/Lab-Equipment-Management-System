@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Physics Lab </h1>
+    <div id = "EquCnt" > <b> EQUIPMENTS </b>
+    <hr>
+    <div id = "boxA"> <button data-page = "screwgauge.html"> Screw Gauges </button></div>
+    <hr>
+    <div id = "boxB"> <button data-page = "stopclock.html"> Stop Clocks </button></div>
+    <hr>
+    <div id = "boxC"> <button data-page = "barmagnet.html"> Bar Magnets </button></div>
+    <hr>
+    <div id = "boxE"> <button data-page = "rheostat.html"> Rheostats </button></div>
+    <hr>
+    </div>
+
+    <script>
+        document.querySelectorAll("#EquCnt button").forEach(button => {
+            button.addEventListener("click", () => {
+                window.location.href = button.dataset.page;
+            });
+        });
+    </script>
+
+    <link rel = "stylesheet" href = "physics.css">
+</body>
+</html>
